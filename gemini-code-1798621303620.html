@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Выкуп автомобилей в Республике Мордовия. Оценка по телефону и фото, быстрый расчёт, оформление сделки.">
+<title>АвтоВыкуп Мордовия — выкуп автомобилей в Саранске и по республике</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#08090b;--panel:#121417;--panel2:#191c20;--line:#30343a;--muted:#a6abb2;--white:#f5f6f7;--blue:#0875cf;--red:#e33b32;--green:#27b36a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Manrope,Arial,sans-serif;line-height:1.55}a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}.topline{height:4px;background:linear-gradient(90deg,#0875cf 0 33%,#174f9b 33% 66%,#e33b32 66%)}header{position:sticky;top:0;z-index:20;background:rgba(8,9,11,.92);backdrop-filter:blur(16px);border-bottom:1px solid #25282d}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:800;letter-spacing:-.7px;font-size:19px;display:flex;align-items:center;gap:12px}.brand small{display:block;color:#858b93;font-size:9px;letter-spacing:2px;font-weight:700}.links{display:flex;gap:26px;color:#c4c8ce;font-size:12px;text-transform:uppercase;letter-spacing:1px}.links a{transition:color .2s ease}.links a:hover{color:var(--white)}.navright{display:flex;align-items:center;gap:16px}.phone{font-size:14px;font-weight:800;white-space:nowrap;transition:color .2s ease}.phone:hover{color:var(--blue)}
+
+/* Анимации кнопок */
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 23px;border:1px solid var(--white);background:var(--white);color:#090a0c;font-size:11px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;cursor:pointer;transition:transform .22s cubic-bezier(.22,1,.36,1),background-color .25s ease,border-color .25s ease,color .25s ease,box-shadow .25s ease}
+.btn::after{content:"";position:absolute;top:0;left:-120%;width:60%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);transition:left .55s ease;pointer-events:none}
+.btn:hover{background:var(--blue);border-color:var(--blue);color:white;transform:translateY(-2px);box-shadow:0 10px 24px rgba(8,117,207,.32)}
+.btn:hover::after{left:140%}
+.btn:active{transform:translateY(0) scale(.97);box-shadow:0 4px 12px rgba(8,117,207,.2)}
+.btn.outline{background:transparent;color:white}
+.btn.outline:hover{background:white;color:#090a0c;border-color:white;box-shadow:0 10px 24px rgba(255,255,255,.16)}
+.btn.outline::after{background:linear-gradient(90deg,transparent,rgba(8,117,207,.18),transparent)}
+
+.hero{min-height:640px;position:relative;display:flex;align-items:center;overflow:hidden;border-bottom:1px solid var(--line);background:linear-gradient(90deg,rgba(8,9,11,.98) 0%,rgba(8,9,11,.86) 45%,rgba(8,9,11,.18) 100%),linear-gradient(0deg,rgba(8,9,11,.6),transparent 45%),url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=2000&q=85') center/cover}.hero:after{content:"";position:absolute;bottom:0;left:0;width:100%;height:4px;background:linear-gradient(90deg,#0875cf 0 33%,#174f9b 33% 66%,#e33b32 66%)}.hero-content{position:relative;z-index:1;padding:90px 0;max-width:690px}.eyebrow{font-size:11px;letter-spacing:2.5px;text-transform:uppercase;color:#b9bec5;font-weight:700;display:flex;align-items:center;gap:12px}.eyebrow:before{content:"";width:30px;height:2px;background:var(--red)}h1{font-size:clamp(40px,6vw,72px);line-height:1.02;letter-spacing:-3px;margin:22px 0;font-weight:800;text-transform:uppercase}h1 span{color:#9da4ac}.lead{font-size:17px;color:#d0d3d7;max-width:510px;margin:0 0 30px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.hero-points{display:flex;gap:30px;margin-top:48px;flex-wrap:wrap}.hero-points div{border-left:1px solid #71777f;padding-left:14px}.hero-points b{display:block;font-size:18px}.hero-points small{color:#aeb4bb;font-size:11px}.section{padding:94px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:38px}.kicker{color:#8d949c;font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:800}.section h2{font-size:clamp(30px,4vw,46px);line-height:1.1;letter-spacing:-1.8px;text-transform:uppercase;margin:10px 0 0}.section-intro{max-width:430px;color:var(--muted);font-size:14px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.tile{background:var(--panel);border:1px solid #282c31;padding:28px;min-height:210px;transition:border-color .25s ease,transform .25s ease}.tile:hover{border-color:#4b535e;transform:translateY(-3px)}.num{color:#6f7780;font-size:12px;letter-spacing:2px}.tile h3{font-size:19px;margin:22px 0 8px}.tile p{color:var(--muted);font-size:13px;margin:0}.steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.step{padding:26px 20px 26px 0;border-right:1px solid var(--line)}.step:not(:first-child){padding-left:20px}.step:last-child{border:0}.step strong{font-size:32px;color:#727a83}.step h3{font-size:15px;margin:12px 0 6px}.step p{font-size:12px;color:var(--muted);margin:0}.band{background:#111418;border-top:1px solid #262b31;border-bottom:1px solid #262b31}.band-inner{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}.band h2{font-size:clamp(30px,4vw,45px);line-height:1.1;text-transform:uppercase;margin:12px 0}.band p{color:var(--muted);font-size:14px}.checks{list-style:none;padding:0;margin:24px 0}.checks li{padding:10px 0;border-bottom:1px solid #292e34;color:#d9dde1;font-size:13px}.checks li:before{content:"✓";color:var(--green);font-weight:800;margin-right:12px}.formbox{background:#171a1e;border:1px solid #333941;padding:32px}.formbox h3{font-size:22px;text-transform:uppercase;margin:0 0 6px}.formbox>p{color:var(--muted);font-size:12px;margin:0 0 22px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}.field label{font-size:10px;color:#aeb4bb;text-transform:uppercase;letter-spacing:1px;font-weight:700}.field input,.field textarea,.field select{width:100%;border:1px solid #3a4048;background:#0d0f12;color:white;padding:14px;outline:none;border-radius:0;transition:border-color .2s ease}.field input:focus,.field textarea:focus,.field select:focus{border-color:#1685e2}.field select{cursor:pointer}.field select:disabled{opacity:.55;cursor:not-allowed}.field textarea{min-height:82px;resize:vertical}.formbox .btn{width:100%;margin-top:14px}.consent{font-size:10px!important;color:#858c94!important;margin:12px 0 0!important}.faq{max-width:850px}.faq details{border-top:1px solid var(--line);padding:20px 0}.faq details:last-child{border-bottom:1px solid var(--line)}.faq summary{cursor:pointer;font-size:15px;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:20px;transition:color .2s ease}.faq summary:hover{color:#fff}.faq summary:after{content:"+";font-size:22px;color:#8b929a}.faq details[open] summary:after{content:"−"}.faq p{color:var(--muted);font-size:14px;line-height:1.65;max-width:780px;margin:14px 0 0}.final-cta{background:linear-gradient(110deg,#15191e,#0c0e11);border:1px solid #30363d;padding:42px;display:flex;align-items:center;justify-content:space-between;gap:24px}.final-cta h2{font-size:clamp(25px,4vw,38px);margin:0;text-transform:uppercase;line-height:1.1}.final-cta p{color:var(--muted);font-size:13px;margin:10px 0 0}footer{padding:38px 0 90px;border-top:1px solid var(--line);color:#8d949c;font-size:11px}.foot{display:flex;justify-content:space-between;gap:24px;align-items:center}.footnav{display:flex;gap:20px}.mobile-cta{display:none}.notice{display:none;background:#14251d;border:1px solid #286c49;padding:12px;margin-top:12px;color:#c8f3d9;font-size:12px}
+
+/* Всплывающая кнопка звонка в нижнем углу */
+.floating-call{position:fixed;right:24px;bottom:24px;z-index:40;width:60px;height:60px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;box-shadow:0 10px 28px rgba(39,179,106,.42);border:1px solid rgba(255,255,255,.22);transition:transform .25s cubic-bezier(.22,1,.36,1),background-color .25s ease,box-shadow .25s ease;animation:callPulse 2.4s infinite}
+.floating-call svg{width:26px;height:26px;fill:currentColor;transition:transform .25s ease}
+.floating-call:hover{transform:scale(1.1);background:#2ecc7a;box-shadow:0 14px 34px rgba(39,179,106,.55)}
+.floating-call:hover svg{transform:rotate(-12deg)}
+.floating-call:active{transform:scale(.96)}
+@keyframes callPulse{0%{box-shadow:0 0 0 0 rgba(39,179,106,.65)}70%{box-shadow:0 0 0 18px rgba(39,179,106,0)}100%{box-shadow:0 0 0 0 rgba(39,179,106,0)}}
+
+@media(max-width:850px){.links{display:none}.nav{height:66px}.navright .phone{display:none}.hero{min-height:660px;background-position:60% center}.hero-content{padding:70px 0}.grid3{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.step:nth-child(2){border-right:0}.step:nth-child(n+3){border-top:1px solid var(--line)}.band-inner{grid-template-columns:1fr;gap:30px}.section{padding:70px 0}.section-head{display:block}.section-intro{margin-top:14px}.foot{display:block}.footnav{margin-top:18px;flex-wrap:wrap}}
+@media(max-width:560px){.wrap{width:min(100% - 30px,1160px)}.brand{font-size:16px}.navright .btn{min-height:42px;padding:0 12px;font-size:9px}.hero{min-height:690px;background-position:62% center}.hero:before{content:"";position:absolute;inset:0;background:rgba(5,7,9,.35)}h1{font-size:43px;letter-spacing:-2px}.lead{font-size:15px}.hero-points{gap:18px;margin-top:35px}.hero-points b{font-size:16px}.grid3{grid-template-columns:1fr}.tile{min-height:170px}.steps{grid-template-columns:1fr 1fr}.step{padding:18px 12px 18px 0}.step:not(:first-child){padding-left:12px}.step strong{font-size:26px}.fields{grid-template-columns:1fr}.field.full{grid-column:auto}.formbox{padding:22px}.final-cta{display:block;padding:28px}.final-cta .btn{margin-top:22px;width:100%}.mobile-cta{display:block;position:fixed;z-index:30;bottom:0;left:0;right:0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(8,9,11,.96);border-top:1px solid #30343a}.mobile-cta .btn{width:100%;min-height:48px}.floating-call{right:16px;bottom:84px;width:54px;height:54px}.floating-call svg{width:24px;height:24px}.footnav{gap:12px}}
+</style>
+</head>
+<body>
+<div class="topline"></div>
+<header><div class="wrap nav">
+<a class="brand" href="#top"><span>АВТОВЫКУП<small>РЕСПУБЛИКА МОРДОВИЯ</small></span></a>
+<nav class="links"><a href="#advantages">Преимущества</a><a href="#how">Как работаем</a><a href="#faq">Вопросы</a><a href="#request">Оценка авто</a></nav>
+<div class="navright"><a class="phone" href="tel:+79279752329">+7 927 975-23-29</a><a class="btn" href="#request">Оценить авто</a></div>
+</div></header>
+<main id="top">
+<section class="hero"><div class="wrap"><div class="hero-content">
+<div class="eyebrow">Выкуп автомобилей · Мордовия</div>
+<h1>Продайте авто<br><span>быстро и выгодно</span></h1>
+<p class="lead">Выкуп автомобилей в Саранске и по всей Республике Мордовия. Рассмотрим разные марки и состояния. Оставьте заявку — обсудим цену и удобное время.</p>
+<div class="hero-actions"><a class="btn" href="#request">Получить оценку</a><a class="btn outline" href="tel:+79279752329">Позвонить сейчас</a></div>
+<div class="hero-points"><div><b>По всей Мордовии</b><small>Выезд по договорённости</small></div><div><b>Без лишних хлопот</b><small>Помощь с оформлением</small></div><div><b>Быстрая оценка</b><small>По фото и описанию</small></div></div>
+</div></div></section>
+<section class="section" id="advantages"><div class="wrap">
+<div class="section-head"><div><div class="kicker">Почему обращаются к нам</div><h2>Продажа без<br>лишних сложностей</h2></div><p class="section-intro">Не нужно размещать объявления, отвечать на десятки звонков и встречаться с незнакомыми покупателями. Обсудим состояние машины и предложим следующий шаг.</p></div>
+<div class="grid3">
+<article class="tile"><div class="num">01 / УДОБНО</div><h3>Оценка по фото</h3><p>Отправьте информацию об автомобиле и несколько фотографий — предварительно сориентируем по стоимости.</p></article>
+<article class="tile"><div class="num">02 / ПРОЗРАЧНО</div><h3>Понятные условия</h3><p>До сделки обсуждаем цену, документы и порядок расчёта. Решение о продаже остаётся за вами.</p></article>
+<article class="tile"><div class="num">03 / РЯДОМ</div><h3>Вся Мордовия</h3><p>Работаем с обращениями из Саранска, Рузаевки, Ковылкино и других населённых пунктов республики.</p></article>
+</div></div></section>
+<section class="section band" id="how"><div class="wrap band-inner"><div><div class="kicker">Всего четыре шага</div><h2>Как проходит<br>выкуп автомобиля</h2><p>Оставьте заявку — мы свяжемся с вами, уточним детали и согласуем дальнейшие действия.</p><ul class="checks"><li>Предварительная оценка по описанию и фото</li><li>Согласование осмотра и итоговой цены</li><li>Проверка документов и оформление сделки</li><li>Расчёт согласованным способом</li></ul><a class="btn outline" href="#request">Оставить заявку</a></div>
+<div class="steps"><div class="step"><strong>01</strong><h3>Заявка</h3><p>Укажите телефон и данные машины.</p></div><div class="step"><strong>02</strong><h3>Оценка</h3><p>Уточним состояние и комплектацию.</p></div><div class="step"><strong>03</strong><h3>Осмотр</h3><p>Согласуем место и время.</p></div><div class="step"><strong>04</strong><h3>Сделка</h3><p>Оформим документы и расчёт.</p></div></div>
+</div></section>
+<section class="section" id="request"><div class="wrap band-inner"><div><div class="kicker">Оставьте контакты</div><h2>Узнайте цену<br>вашего автомобиля</h2><p>Заполните короткую форму. Мы свяжемся с вами, чтобы уточнить детали и договориться об оценке.</p><ul class="checks"><li>Марка и модель автомобиля</li><li>Год выпуска и пробег</li><li>Состояние и ваши ожидания по цене</li></ul></div>
+<div class="formbox"><h3>Заявка на оценку</h3><p>Обычно заполнение занимает меньше минуты.</p>
+<form id="leadForm">
+<div class="fields">
+<div class="field"><label for="name">Ваше имя *</label><input id="name" name="name" placeholder="Как к вам обращаться" required></div>
+<div class="field"><label for="phone">Телефон *</label><input id="phone" name="phone" type="tel" placeholder="+7 (___) ___-__-__" required></div>
+<div class="field">
+  <label for="brand">Марка автомобиля *</label>
+  <select id="brand" name="brand" required>
+    <option value="">Выберите марку</option>
+    <option value="LADA (ВАЗ)">LADA (ВАЗ)</option>
+    <option value="Kia">Kia</option>
+    <option value="Hyundai">Hyundai</option>
+    <option value="Toyota">Toyota</option>
+    <option value="Volkswagen">Volkswagen</option>
+    <option value="Renault">Renault</option>
+    <option value="Skoda">Skoda</option>
+    <option value="Nissan">Nissan</option>
+    <option value="Ford">Ford</option>
+    <option value="Chevrolet">Chevrolet</option>
+    <option value="Mitsubishi">Mitsubishi</option>
+    <option value="Mazda">Mazda</option>
+    <option value="BMW">BMW</option>
+    <option value="Mercedes-Benz">Mercedes-Benz</option>
+    <option value="Audi">Audi</option>
+    <option value="Chery">Chery</option>
+    <option value="Geely">Geely</option>
+    <option value="Haval">Haval</option>
+    <option value="Другая марка">Другая марка</option>
+  </select>
+</div>
+<div class="field">
+  <label for="model">Модель автомобиля *</label>
+  <select id="model" name="model" required disabled>
+    <option value="">Сначала выберите марку</option>
+  </select>
+</div>
+<div class="field"><label for="year">Год выпуска</label><input id="year" name="year" inputmode="numeric" placeholder="Например, 2016"></div>
+<div class="field"><label for="mileage">Пробег (км)</label><input id="mileage" name="mileage" inputmode="numeric" placeholder="Например, 120 000"></div>
+<div class="field full"><label for="details">Дополнительная информация</label><textarea id="details" name="details" placeholder="Состояние, город, комплектация, желаемая цена..."></textarea></div>
+</div>
+<button class="btn" type="submit">Отправить заявку</button>
+<p class="consent">Нажимая кнопку, вы соглашаетесь на обработку персональных данных для ответа на обращение.</p>
+<div class="notice" id="notice" role="status">Форма подготовлена. Для реального приёма заявок подключите адрес Formspree в настройках сайта — инструкция есть в README.</div>
+</form></div>
+</div></section>
+<section class="section" id="faq"><div class="wrap"><div class="section-head"><div><div class="kicker">Есть вопросы?</div><h2>Часто спрашивают</h2></div><p class="section-intro">Подробно отвечаем на самые популярные вопросы о продаже и выкупе автомобиля в Республике Мордовия.</p></div>
+<div class="faq">
+<details><summary>Какие автомобили вы рассматриваете?</summary><p>Мы рассматриваем широкий спектр легковых автомобилей и кроссоверов: как популярные иномарки и отечественные модели LADA, так и более редкие машины разных годов выпуска. Для нас не принципиальны марка, тип коробки передач или пробег — мы готовы обсудить продажу автомобилей в хорошем состоянии, машин с большим пробегом, после длительного простоя или требующих косметического ремонта. Оставьте заявку с указанием марки, модели, года выпуска и краткого описания состояния, и мы оперативно сообщим, какое предложение сможем сделать.</p></details>
+<details><summary>Вы выезжаете за пределы Саранска?</summary><p>Да, мы работаем не только в Саранске, но и принимаем обращения со всей территории Республики Мордовия — включая Рузаевку, Ковылкино, Комсомольский, Чамзинку, Торбеево, Краснослободск и другие населённые пункты. Если автомобиль на ходу, мы можем договориться о встрече в удобном для вас месте. Если же машина не передвигается своим ходом, возможность, время выезда и условия транспортировки обсуждаются индивидуально после предварительной оценки по телефону и фотографиям.</p></details>
+<details><summary>Можно ли узнать стоимость по фотографиям?</summary><p>Да, предварительную оценку удобно получить дистанционно. Для наиболее точного расчёта желательно прислать несколько фотографий автомобиля с разных ракурсов (спереди, сзади, по бокам, салон и приборную панель с пробегом), а также указать год выпуска, объём двигателя, коробку передач, количество владельцев и имеющиеся дефекты. На основе этих данных мы назовём реальный диапазон стоимости, а окончательная сумма фиксируется при личном осмотре машины и проверке документов.</p></details>
+<details><summary>Выкупаете автомобили с неисправностями?</summary><p>Да, мы рассматриваем автомобили с техническими неисправностями, кузовными дефектами, после мелких или серьёзных ДТП, а также с проблемами по двигателю, коробке передач или ходовой части. Вам не нужно тратить время и деньги на дорогостоящий ремонт перед продажей — просто честно опишите поломки или повреждения в заявке. Мы оценим объём предстоящих работ и предложим справедливую цену с учётом текущего состояния автомобиля.</p></details>
+<details><summary>Какие документы нужны для сделки?</summary><p>Для стандартного оформления сделки потребуются паспорт владельца автомобиля, паспорт транспортного средства (ПТС или выписка из электронного ПТС), свидетельство о регистрации (СТС), а также комплект ключей. Если автомобиль продаётся не собственником, дополнительно понадобится нотариально заверенная доверенность с правом продажи. Мы помогаем правильно составить договор купли-продажи, проверяем юридическую чистоту и сопровождаем вас на всех этапах оформления, чтобы сделка прошла спокойно и безопасно.</p></details>
+</div></div></section>
+<section class="section"><div class="wrap"><div class="final-cta"><div><h2>Готовы продать автомобиль?</h2><p>Оставьте заявку — обсудим оценку и удобный формат сделки.</p></div><a class="btn" href="#request">Оценить автомобиль</a></div></div></section>
+</main>
+<footer><div class="wrap foot"><div>© <span id="yearNow"></span> АвтоВыкуп Мордовия. Информация на сайте носит справочный характер.</div><div class="footnav"><a href="#request">Оставить заявку</a><a href="thanks.html">Страница благодарности</a></div></div></footer>
+<div class="mobile-cta"><a class="btn" href="#request">Оставить заявку на выкуп</a></div>
+
+<!-- Всплывающая кнопка звонка -->
+<a class="floating-call" href="tel:+79279752329" aria-label="Позвонить сейчас" title="Позвонить: +7 927 975-23-29">
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.07 21 3 13.93 3 5a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z"/>
+  </svg>
+</a>
+
+<script>
+document.getElementById('yearNow').textContent=new Date().getFullYear();
+
+const modelsByBrand = {
+  'LADA (ВАЗ)': ['Granta', 'Vesta', 'Largus', 'Priora', 'Kalina', '2114 / 2115', '2107 / Классика', 'Niva Travel / Legend', 'XRAY', 'Другая модель'],
+  'Kia': ['Rio', 'Ceed', 'Cerato', 'Sportage', 'Sorento', 'K5 / Optima', 'Soul', 'Picanto', 'Другая модель'],
+  'Hyundai': ['Solaris', 'Creta', 'Elantra', 'Tucson', 'Santa Fe', 'Sonata', 'i30', 'ix35', 'Другая модель'],
+  'Toyota': ['Camry', 'Corolla', 'RAV4', 'Land Cruiser', 'Prado', 'Avensis', 'Highlander', 'Другая модель'],
+  'Volkswagen': ['Polo', 'Tiguan', 'Passat', 'Jetta', 'Golf', 'Touareg', 'Другая модель'],
+  'Renault': ['Logan', 'Sandero', 'Duster', 'Kaptur', 'Arkana', 'Megane', 'Fluence', 'Другая модель'],
+  'Skoda': ['Rapid', 'Octavia', 'Kodiaq', 'Karoq', 'Superb', 'Yeti', 'Fabia', 'Другая модель'],
+  'Nissan': ['Qashqai', 'X-Trail', 'Almera', 'Juke', 'Teana', 'Note', 'Terrano', 'Другая модель'],
+  'Ford': ['Focus', 'Mondeo', 'Kuga', 'Fiesta', 'Fusion', 'EcoSport', 'Другая модель'],
+  'Chevrolet': ['Cruze', 'Lacetti', 'Aveo', 'Niva', 'Captiva', 'Cobalt', 'Другая модель'],
+  'Mitsubishi': ['Outlander', 'Lancer', 'ASX', 'Pajero', 'L200', 'Другая модель'],
+  'Mazda': ['3', '6', 'CX-5', 'CX-7', 'CX-9', 'Другая модель'],
+  'BMW': ['3 Series', '5 Series', 'X3', 'X5', 'X6', 'Другая модель'],
+  'Mercedes-Benz': ['C-Class', 'E-Class', 'S-Class', 'GLC', 'GLE', 'Другая модель'],
+  'Audi': ['A3', 'A4', 'A6', 'Q3', 'Q5', 'Q7', 'Другая модель'],
+  'Chery': ['Tiggo 4 / 4 Pro', 'Tiggo 7 Pro', 'Tiggo 8 Pro', 'Arrizo', 'Другая модель'],
+  'Geely': ['Coolray', 'Atlas', 'Tugella', 'Monjaro', 'Emgrand', 'Другая модель'],
+  'Haval': ['Jolion', 'F7 / F7x', 'Dargo', 'M6', 'H9', 'Другая модель'],
+  'Другая марка': ['Укажу в комментарии']
+};
+
+const brandSelect = document.getElementById('brand');
+const modelSelect = document.getElementById('model');
+
+brandSelect.addEventListener('change', function(){
+  const selected = this.value;
+  modelSelect.innerHTML = '';
+  if(!selected || !modelsByBrand[selected]){
+    modelSelect.disabled = true;
+    const opt = document.createElement('option');
+    opt.value = '';
+    opt.textContent = 'Сначала выберите марку';
+    modelSelect.appendChild(opt);
+    return;
+  }
+  modelSelect.disabled = false;
+  const placeholder = document.createElement('option');
+  placeholder.value = '';
+  placeholder.textContent = 'Выберите модель';
+  modelSelect.appendChild(placeholder);
+  modelsByBrand[selected].forEach(function(m){
+    const opt = document.createElement('option');
+    opt.value = m;
+    opt.textContent = m;
+    modelSelect.appendChild(opt);
+  });
+});
+
+const form=document.getElementById('leadForm');
+form.addEventListener('submit',function(e){
+ e.preventDefault();
+ const phone=document.getElementById('phone').value.replace(/\D/g,'');
+ if(phone.length<10){alert('Пожалуйста, укажите корректный номер телефона.');return;}
+ const endpoint=window.FORM_ENDPOINT||'';
+ if(endpoint){
+  fetch(endpoint,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}})
+   .then(r=>{if(!r.ok)throw new Error('send');location.href='thanks.html';})
+   .catch(()=>alert('Не удалось отправить заявку. Попробуйте позвонить нам.'));
+ }else{
+  sessionStorage.setItem('leadDraft',JSON.stringify(Object.fromEntries(new FormData(form).entries())));
+  document.getElementById('notice').style.display='block';
+  document.getElementById('notice').textContent='Демонстрационный режим: заявка не отправлена. Подключите Formspree в файле index.html (переменная FORM_ENDPOINT), чтобы заявки поступали вам.';
+ }
+});
+</script>
+<script>window.FORM_ENDPOINT=''; // Вставьте сюда URL вашей формы Formspree, например https://formspree.io/f/XXXXXXXX</script>
+</body></html>
